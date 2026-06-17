@@ -72,7 +72,8 @@ def log_problem(save_path):
     print("    MATH PROBLEM DATABASE LOGGER    ")
     print("====================================")
 
-    category      = get_simple_input("Category")
+    category      = get_simple_input("Category (Field of math)")
+    problem_type  = get_simple_input("Type of Problem (Exercise, Theorem, Computation, etc)")
     source        = get_simple_input("Problem Source")
     problem       = get_quoted_input("Problem Statement (LaTeX recommended)")
     what_i_knew   = get_quoted_input("What I knew")
@@ -89,6 +90,7 @@ def log_problem(save_path):
         "Category": category,
         "Problem Source": source,
         "Problem": problem,
+        "Problem Type": problem_type,
         "What I knew": what_i_knew,
         "First attempt": first_attempt,
         "First try": first_try,
