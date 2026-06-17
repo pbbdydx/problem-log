@@ -1,6 +1,6 @@
 # Math Problem Logger
 
-A CLI tool for logging math and stats problems with structured notes on your reasoning process — what you knew going in, how your first attempt went, where you got stuck, and what the key insight was.
+A CLI tool for logging math problems with structured notes on your reasoning process — what you knew going in, how your first attempt went, where you got stuck, and what the key insight was.
 
 Built for building a personal, annotated problem database that can later be analyzed for patterns in how you think and where you consistently go wrong.
 
