@@ -47,6 +47,7 @@ Each session prompts you for the following fields:
 | `Category` | Topic area (e.g. Real Analysis, Probability) |
 | `Problem Source` | Textbook and problem number (e.g. S&S ch2 ex6a) |
 | `Problem Statement` | Full problem text — LaTeX recommended |
+| `Problem Type` | Exercise, Theorem, Corollary, Computation, etc.|
 | `What I knew` | Relevant theorems, techniques, or intuitions you had going in |
 | `First attempt` | How you approached it — correct or not |
 | `First try` | Whether you solved it without getting stuck |
