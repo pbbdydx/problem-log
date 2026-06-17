@@ -11,7 +11,7 @@ Built for building a personal, annotated problem database that can later be anal
 1. Clone the repo and place `log_problem.py` inside `~/learning_log/`:
 
 ```bash
-git clone https://github.com/yourusername/math-problem-logger.git
+git clone https://github.com/pbbdydx/math-problem-logger.git
 mv math-problem-logger/log_problem.py ~/learning_log/
 ```
 
